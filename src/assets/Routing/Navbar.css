@@ -1,0 +1,25 @@
+.navbar {
+  background: #1e293b;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.active {
+  color: #facc15;
+  border-bottom: 2px solid #facc15;
+  padding-bottom: 4px;
+}
